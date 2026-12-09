@@ -16,7 +16,7 @@ CiaoTool Solana One-to-Many Transfer enables users to send SOL or SPL tokens fro
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>One-to-Multi Transfer</td><td><a href="https://ciaotool.io/en-US/transfer/one-to-many/">https://ciaotool.io/en-US/transfer/one-to-many/</a></td></tr><tr><td>Tutorial</td><td><a href="one-to-many.md">one-to-many.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>One-to-Multi Transfer</td><td><a href="https://sol.ciaotool.io/en/transfer/one-to-many">https://sol.ciaotool.io/en/transfer/one-to-many</a></td></tr><tr><td>Tutorial</td><td><a href="one-to-many.md">one-to-many.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -30,7 +30,7 @@ CiaoTool Solana Many-to-One Transfer enables users to consolidate SOL or SPL tok
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Multi-to-One Transfer</td><td><a href="https://ciaotool.io/en-US/transfer/many-to-one">https://ciaotool.io/en-US/transfer/many-to-one</a></td></tr><tr><td>Tutorial</td><td><a href="many-to-one.md">many-to-one.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Multi-to-One Transfer</td><td><a href="https://sol.ciaotool.io/en/transfer/many-to-one">https://sol.ciaotool.io/en/transfer/many-to-one</a></td></tr><tr><td>Tutorial</td><td><a href="many-to-one.md">many-to-one.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -44,7 +44,7 @@ Many-to-many transfers use “Sender Address–Recipient Address–Amount” as 
 {% endcolumn %}
 
 {% column %}
-<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Multi-to-Multi</td><td><a href="https://ciaotool.io/en-US/transfer/many-to-many">https://ciaotool.io/en-US/transfer/many-to-many</a></td></tr><tr><td>Tutorial</td><td><a href="many-to-many.md">many-to-many.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Multi-to-Multi</td><td><a href="https://sol.ciaotool.io/en/transfer/many-to-many">https://sol.ciaotool.io/en/transfer/many-to-many</a></td></tr><tr><td>Tutorial</td><td><a href="many-to-many.md">many-to-many.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -58,7 +58,7 @@ CiaoTool SOL Relay Transfer automatically generates intermediary wallets and div
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Relay Transfer</td><td><a href="https://ciaotool.io/en-US/transfer/relay-transfer">https://ciaotool.io/en-US/transfer/relay-transfer</a></td></tr><tr><td>Tutorial</td><td><a href="sol-relay-transfer.md">sol-relay-transfer.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Relay Transfer</td><td><a href="https://sol.ciaotool.io/en/transfer/relay-transfer">https://sol.ciaotool.io/en/transfer/relay-transfer</a></td></tr><tr><td>Tutorial</td><td><a href="sol-relay-transfer.md">sol-relay-transfer.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 

@@ -27,7 +27,7 @@ When executed successfully, the sell transactions within the Bundle are complete
 
 Start your Multi-address Bundled Sell on Meteora with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/meteora/multi-address-sell" %}
+{% embed url="https://sol.ciaotool.io/en/meteora/multi-address-sell" %}
 
 ***
 

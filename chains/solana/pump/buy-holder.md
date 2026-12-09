@@ -17,7 +17,7 @@ description: >-
 
 Start your Boost Holders on PumpFun and PumpSwap with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/new-address-holders" %}
+{% embed url="https://sol.ciaotool.io/en/pump/new-address-holders" %}
 
 ***
 

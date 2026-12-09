@@ -18,7 +18,7 @@ The system converts these settings into independent trading tasks and submits th
 
 Start your Batch Swap on PumpFun and PumpSwap with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/batch-swap" %}
+{% embed url="https://sol.ciaotool.io/en/pump/batch-swap" %}
 
 ***
 

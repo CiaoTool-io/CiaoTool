@@ -25,7 +25,7 @@ CiaoTool Solana Batch Wallet Creator is a free address-generation tool that crea
 
 Start batch-creating your wallets on the Solana network with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/wallet/wallet-create" %}
+{% embed url="https://sol.ciaotool.io/en/wallet/wallet-create" %}
 
 ***
 

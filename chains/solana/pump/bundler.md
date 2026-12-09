@@ -19,7 +19,7 @@ The token creation and buy transactions are arranged in a specified order and su
 
 Start your Bundler on PumpFun with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en-US/pump/create-and-buy" %}
+{% embed url="https://sol.ciaotool.io/en/pump/create-and-buy" %}
 
 ***
 

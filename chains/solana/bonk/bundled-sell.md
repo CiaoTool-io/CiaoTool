@@ -27,7 +27,7 @@ When executed successfully, the sell transactions within the Bundle are complete
 
 Start your Multi-address Bundled Sell on Bonk.fun with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en-US/bonk/multi-address-sell" %}
+{% embed url="https://sol.ciaotool.io/en/bonk/multi-address-sell" %}
 
 ***
 

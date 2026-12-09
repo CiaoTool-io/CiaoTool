@@ -28,7 +28,7 @@ During token trades and transfers, the program automatically deducts the configu
 
 Start your Standard Token Creator on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/token/tax-token" %}
+{% embed url="https://sol.ciaotool.io/en/token/tax-token" %}
 
 ***
 

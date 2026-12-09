@@ -5,7 +5,7 @@ description: >-
   improve market activity.
 ---
 
-# Bonk - Boost Makers Guide
+# BonkFun - Boost Makers Guide
 
 {% hint style="info" %}
 **CiaoTool Bonk Boost Makers** now fully supports all quote tokens, including official **SOL and USD1**.
@@ -19,7 +19,7 @@ The system automatically completes the entire process: wallet creation, fund dis
 
 Start your Boost Makers on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/newaddr-buyers-markers" %}
 
 ***
 

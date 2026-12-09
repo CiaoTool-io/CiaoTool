@@ -27,7 +27,7 @@ When executed successfully, all transactions in the Bundle are completed sequent
 
 Start your Multi-address Bundled Buy on PumpFun and PumpSwap with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/en/pump/multi-address-buy" %}
 
 ***
 

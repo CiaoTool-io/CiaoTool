@@ -27,7 +27,7 @@ CiaoTool provides a no-code Solana token creation tool. Use the visual interface
 
 Start your Standard Token Creator on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/token/create-token" %}
+{% embed url="https://sol.ciaotool.io/en/token/create-token" %}
 
 ***
 

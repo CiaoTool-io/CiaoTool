@@ -17,7 +17,7 @@ description: >-
 
 Start your Boost Holders on Meteora with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/meteora/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/en/meteora/new-address-holders" %}
 
 ***
 

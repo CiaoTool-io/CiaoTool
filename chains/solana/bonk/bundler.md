@@ -19,7 +19,7 @@ The token creation and buy transactions are arranged in a specified order and su
 
 Start your Bundler on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/create-and-buy" %}
+{% embed url="https://sol.ciaotool.io/en/bonk/create-and-buy" %}
 
 ***
 

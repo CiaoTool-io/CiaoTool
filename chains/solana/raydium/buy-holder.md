@@ -17,7 +17,7 @@ description: >-
 
 Start your Boost Holders on Raydium with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/raydium/new-address-holders" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/new-address-holders" %}
 
 ***
 

@@ -7,7 +7,7 @@ description: >-
 # Solana - Batch Rent Recovery Tutorial
 
 {% hint style="success" %}
-**Solana Batch Rent Recovery：**[**https://ciaotool.io/en/wallet/claim-rent-batch**](https://ciaotool.io/en/wallet/claim-rent-batch)
+**Solana Batch Rent Recovery：**[**https://sol.ciaotool.io/en/wallet/claim-rent-batch**](https://sol.ciaotool.io/en/wallet/claim-rent-batch)
 {% endhint %}
 
 #### 🔗 Steps to Operate

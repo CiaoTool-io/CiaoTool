@@ -19,7 +19,7 @@ The system converts these settings into independent trading tasks and submits th
 
 Start your Batch Swap on Raydium with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/raydium/batch-swap" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/batch-swap" %}
 
 ***
 

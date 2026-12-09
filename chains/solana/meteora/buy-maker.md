@@ -19,7 +19,7 @@ The system automatically completes the entire process: wallet creation, fund dis
 
 Start your Boost Makers on Meteora with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/meteora/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/en/meteora/newaddr-buyers-markers" %}
 
 ***
 

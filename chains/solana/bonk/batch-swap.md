@@ -19,7 +19,7 @@ The system converts these settings into independent trading tasks and submits th
 
 Start your Batch Swap on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/batch-swap" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/batch-swap" %}
 
 ***
 

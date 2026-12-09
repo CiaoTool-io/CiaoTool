@@ -24,7 +24,7 @@ When successfully executed, all transactions in the Bundle are completed in the 
 
 Start your Bundled Graduate on PumpFun with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/bundled-graduate" %}
+{% embed url="https://sol.ciaotool.io/en/pump/bundled-graduate" %}
 
 ***
 

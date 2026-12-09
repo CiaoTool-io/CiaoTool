@@ -27,7 +27,7 @@ When executed successfully, the sell and multiple buy transactions are completed
 
 Start your Sell & Bundled Buy on Raydium with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/raydium/sell-buy" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/sell-buy" %}
 
 ***
 

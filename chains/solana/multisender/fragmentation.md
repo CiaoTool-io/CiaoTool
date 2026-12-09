@@ -28,7 +28,7 @@ The system can automatically generate recipient wallets, calculate allocation am
 
 Start your holding dispersal and fragmented asset migration on the Solana network now using CiaoTool's Fragmentation feature:
 
-{% embed url="https://ciaotool.io/en/asset-migration/fragmentation" %}
+{% embed url="https://sol.ciaotool.io/en/asset-migration/fragmentation" %}
 
 ***
 

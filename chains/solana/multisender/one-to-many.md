@@ -28,7 +28,7 @@ The system automatically creates and groups transfer tasks based on the number o
 
 Start your One-to-Multi Transfer on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/transfer/one-to-many" %}
+{% embed url="https://sol.ciaotool.io/en/transfer/one-to-many" %}
 
 ***
 

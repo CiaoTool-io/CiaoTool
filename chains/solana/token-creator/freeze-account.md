@@ -8,7 +8,7 @@ description: >-
 # Solana - Freeze Account Tutorial
 
 {% hint style="success" %}
-**Solana Freeze Account：**[**https://ciaotool.io/en/token/freeze-account**](https://ciaotool.io/en/token/freeze-account)
+**Solana Freeze Account：**[**https://sol.ciaotool.io/en/token/freeze-account**](https://sol.ciaotool.io/en/token/freeze-account)
 {% endhint %}
 
 ## What Is Solana Account Freeze (Blacklist)?

@@ -4,10 +4,10 @@ description: >-
   burning, and other operations.
 ---
 
-# Solana - Token Management Tutorial
+# Solana - Token Console Tutorial
 
 {% hint style="success" %}
-**Solana Token Management：**[**https://ciaotool.io/en/token/management**](https://ciaotool.io/en/token/management)
+**Solana Token Management：**[**https://sol.ciaotool.io/en/token/management**](https://ciaotool.io/en/token/management)
 {% endhint %}
 
 ## What is Solana Token Management?

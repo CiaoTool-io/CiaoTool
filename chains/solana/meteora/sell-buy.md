@@ -27,7 +27,7 @@ When executed successfully, the sell and multiple buy transactions are completed
 
 Start your Sell & Bundled Buy on Meteora with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/meteora/sell-buy" %}
+{% embed url="https://sol.ciaotool.io/en/meteora/sell-buy" %}
 
 ***
 

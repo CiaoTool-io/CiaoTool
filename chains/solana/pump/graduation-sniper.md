@@ -21,7 +21,7 @@ The process consists of two independent Bundles:
 
 Start your Graduation Sniper on PumpFun with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/graduation-sniper" %}
+{% embed url="https://sol.ciaotool.io/en/pump/graduation-sniper" %}
 
 ***
 

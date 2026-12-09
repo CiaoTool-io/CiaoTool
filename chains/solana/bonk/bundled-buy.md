@@ -26,7 +26,7 @@ When executed successfully, all transactions in the Bundle are completed sequent
 
 Start your Multi-address Bundled Buy on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/en/bonk/multi-address-buy" %}
 
 ***
 

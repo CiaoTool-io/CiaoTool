@@ -15,7 +15,7 @@ Token-2022 fees are not transferred to the project wallet in real time. Instead,
 
 Start your Tax Fee Claim on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/token/tax-fee-claim" %}
+{% embed url="https://sol.ciaotool.io/en/token/tax-fee-claim" %}
 
 ***
 

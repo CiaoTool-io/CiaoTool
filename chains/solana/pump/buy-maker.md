@@ -19,7 +19,7 @@ The system automatically completes the entire process: wallet creation, fund dis
 
 Start your Boost Makers on PumpFun and PumpSwap with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/en/pump/newaddr-buyers-markers" %}
 
 ***
 

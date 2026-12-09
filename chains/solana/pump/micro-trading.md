@@ -19,7 +19,7 @@ The tool uses Pump.fun’s recent trading activity display mechanism to keep tok
 
 Start your Micro Trading on PumpFun with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/micro-trading" %}
+{% embed url="https://sol.ciaotool.io/en/pump/micro-trading" %}
 
 ***
 

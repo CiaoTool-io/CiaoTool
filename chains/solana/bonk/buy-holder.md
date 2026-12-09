@@ -5,7 +5,7 @@ description: >-
   distribution.
 ---
 
-# Bonk - Boost Holders Guide
+# BonkFun - Boost Holders Guide
 
 {% hint style="info" %}
 **CiaoTool Bonk Boost Makers** now fully supports all quote tokens, including official **SOL and USD1**.
@@ -17,7 +17,7 @@ description: >-
 
 Start your Boost Holders on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/new-address-holders" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/new-address-holders" %}
 
 ***
 

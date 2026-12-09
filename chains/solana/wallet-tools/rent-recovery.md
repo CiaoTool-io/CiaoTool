@@ -7,7 +7,7 @@ description: >-
 # Solana - Rent Recovery Tutorial
 
 {% hint style="success" %}
-**Rent Recovery：**[**https://ciaotool.io/en/wallet/claim-rent**](https://ciaotool.io/en/wallet/claim-rent)
+**Rent Recovery：**[**https://sol.ciaotool.io/en/wallet/claim-rent**](https://sol.ciaotool.io/en/wallet/claim-rent)
 {% endhint %}
 
 #### 📝 Steps to Use

@@ -26,7 +26,7 @@ When executed successfully, the sell and multiple buy transactions are completed
 
 Start your Sell & Bundled Buy on PumpFun and PumpSwap with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/pump/sell-buy" %}
+{% embed url="https://sol.ciaotool.io/en/pump/sell-buy" %}
 
 ***
 

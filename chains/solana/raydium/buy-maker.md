@@ -19,7 +19,7 @@ The system automatically completes the entire process: wallet creation, fund dis
 
 Start your Boost Makers on Raydium with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/raydium/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/en/raydium/newaddr-buyers-markers" %}
 
 ***
 

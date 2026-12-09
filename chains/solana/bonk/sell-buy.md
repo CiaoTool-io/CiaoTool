@@ -27,7 +27,7 @@ When executed successfully, the sell and multiple buy transactions are completed
 
 Start your Sell & Bundled Buy on Bonk with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/bonk/sell-buy" %}
+{% embed url="https://sol.ciaotool.io/en/bonk/sell-buy" %}
 
 ***
 

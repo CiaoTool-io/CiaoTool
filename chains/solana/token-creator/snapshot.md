@@ -8,7 +8,7 @@ description: >-
 # Solana - Token Snapshot Tutorial
 
 {% hint style="success" %}
-**Solana Token Snapshot:** [https://ciaotool.io/en/token/holder-snapshot](https://ciaotool.io/en/token/holder-snapshot)
+**Solana Token Snapshot:** [https://sol.ciaotool.io/en/token/holder-snapshot](https://sol.ciaotool.io/en/token/holder-snapshot)
 {% endhint %}
 
 ## What is a Solana Token Snapshot?

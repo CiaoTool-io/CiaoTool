@@ -8,7 +8,7 @@ description: >-
 # Solana - Burn Token Tutorial
 
 {% hint style="success" %}
-**Solana Burn Token：**[**https://ciaotool.io/en/token/burn**](https://ciaotool.io/en/token/burn)
+**Solana Burn Token：**[**https://sol.ciaotool.io/en/token/burn**](https://sol.ciaotool.io/en/token/burn)
 {% endhint %}
 
 ## What is Token Burning on Solana?

@@ -29,7 +29,7 @@ Import your sending wallets and recipient addresses, configure amounts and submi
 
 Start your Multi-to-Multi Transfer on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/transfer/many-to-many" %}
+{% embed url="https://sol.ciaotool.io/en/transfer/many-to-many" %}
 
 ***
 

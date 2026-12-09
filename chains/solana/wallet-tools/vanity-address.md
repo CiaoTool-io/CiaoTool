@@ -20,7 +20,7 @@ Each result includes the wallet address and its corresponding private key. Vanit
 
 Start batch-creating your wallets on the Solana network with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/wallet/vanity-address" %}
+{% embed url="https://sol.ciaotool.io/en/wallet/vanity-address" %}
 
 ***
 

@@ -30,7 +30,7 @@ The system generates relay addresses, builds transactions, and tracks execution 
 
 Start your SOL Relay Transfer on Solana with CiaoTool now:
 
-{% embed url="https://ciaotool.io/en/transfer/relay-transfer" %}
+{% embed url="https://sol.ciaotool.io/en/transfer/relay-transfer" %}
 
 ***
 
