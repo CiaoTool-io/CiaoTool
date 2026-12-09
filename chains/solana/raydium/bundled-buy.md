@@ -24,7 +24,7 @@ CiaoTool Solana 多地址捆绑买入是一款面向 Raydium 的多钱包交易�
 
 立即在 Solana 上，用 CiaoTool 进行多地址捆绑买入操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/raydium/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/raydium/multi-address-buy" %}
 
 ***
 

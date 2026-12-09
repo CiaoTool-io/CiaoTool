@@ -5,7 +5,7 @@ description: 支持一键更新 Solana 链上代币信息，包括代币元数�
 # Solana - 代币更新教程
 
 {% hint style="success" %}
-**Solana 代币更新**：[https://ciaotool.io/zh-Hans/token/update](https://ciaotool.io/zh-Hans/token/update)
+**Solana 代币更新**：[https://sol.ciaotool.io/zh-Hans/token/update](https://sol.ciaotool.io/zh-Hans/token/update)
 {% endhint %}
 
 #### **🎯 什么是代币更新？**

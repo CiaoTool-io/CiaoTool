@@ -18,7 +18,7 @@ description: >-
 
 立即在 Pump.fun 和 PumpSwap 平台上，用 CiaoTool 进提升交易人数操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/newaddr-buyers-markers" %}
 
 ***
 

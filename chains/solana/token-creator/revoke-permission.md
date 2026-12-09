@@ -5,7 +5,7 @@ description: 一键放弃 Solana 上代币控制权限，CiaoTool 助您增加�
 # Solana - 放弃权限教程
 
 {% hint style="success" %}
-**Solana 放弃权限**：[https://ciaotool.io/zh-Hans/token/token-authority](https://ciaotool.io/zh-Hans/token/token-authority)
+**Solana 放弃权限**：[https://sol.ciaotool.io/zh-Hans/token/token-authority](https://sol.ciaotool.io/zh-Hans/token/token-authority)
 {% endhint %}
 
 ## **🎯 什么是 Solana 放弃权限？**

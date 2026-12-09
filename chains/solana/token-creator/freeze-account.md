@@ -5,7 +5,7 @@ description: Solana 冻结账户功能允许持有权限的账户暂时限制指
 # Solana - 冻结账户教程
 
 {% hint style="success" %}
-**Solana 冻结账户：**[https://ciaotool.io/zh-Hans/token/freeze-account](https://ciaotool.io/zh-Hans/token/freeze-account)
+**Solana 冻结账户：**[https://sol.ciaotool.io/zh-Hans/token/freeze-account](https://sol.ciaotool.io/zh-Hans/token/freeze-account)
 {% endhint %}
 
 #### **🎯 什么是 Solana 冻结账户（黑名单）？**

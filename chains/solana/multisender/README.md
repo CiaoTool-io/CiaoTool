@@ -17,7 +17,7 @@ icon: '3'
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>一对多转账</td><td><a href="https://ciaotool.io/zh-Hans/transfer/one-to-many">https://ciaotool.io/zh-Hans/transfer/one-to-many</a></td></tr><tr><td>功能教程 - 一转多</td><td><a href="one-to-many-old.md">one-to-many-old.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>一对多转账</td><td><a href="https://sol.ciaotool.io/zh-Hans/transfer/one-to-many">https://sol.ciaotool.io/zh-Hans/transfer/one-to-many</a></td></tr><tr><td>功能教程 - 一转多</td><td><a href="one-to-many-old.md">one-to-many-old.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -33,7 +33,7 @@ icon: '3'
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>多对一转账</td><td><a href="https://ciaotool.io/zh-Hans/transfer/many-to-one">https://ciaotool.io/zh-Hans/transfer/many-to-one</a></td></tr><tr><td>功能教程</td><td><a href="many-to-one-old.md">many-to-one-old.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>多对一转账</td><td><a href="https://sol.ciaotool.io/zh-Hans/transfer/many-to-one">https://sol.ciaotool.io/zh-Hans/transfer/many-to-one</a></td></tr><tr><td>功能教程</td><td><a href="many-to-one-old.md">many-to-one-old.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -47,7 +47,7 @@ icon: '3'
 {% endcolumn %}
 
 {% column %}
-<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>多对多转账</td><td><a href="https://ciaotool.io/zh-Hans/transfer/many-to-many">https://ciaotool.io/zh-Hans/transfer/many-to-many</a></td></tr><tr><td>功能教程</td><td><a href="many-to-many-old.md">many-to-many-old.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>多对多转账</td><td><a href="https://sol.ciaotool.io/zh-Hans/transfer/many-to-many">https://sol.ciaotool.io/zh-Hans/transfer/many-to-many</a></td></tr><tr><td>功能教程</td><td><a href="many-to-many-old.md">many-to-many-old.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 
@@ -63,7 +63,7 @@ icon: '3'
 {% endcolumn %}
 
 {% column %}
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>中转转账</td><td><a href="https://ciaotool.io/zh-Hans/transfer/relay-transfer">https://ciaotool.io/zh-Hans/transfer/relay-transfer</a></td></tr><tr><td>功能教程</td><td><a href="sol-relay-transfer.md">sol-relay-transfer.md</a></td></tr></tbody></table>
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>中转转账</td><td><a href="https://sol.ciaotool.io/zh-Hans/transfer/relay-transfer">https://sol.ciaotool.io/zh-Hans/transfer/relay-transfer</a></td></tr><tr><td>功能教程</td><td><a href="sol-relay-transfer.md">sol-relay-transfer.md</a></td></tr></tbody></table>
 {% endcolumn %}
 {% endcolumns %}
 

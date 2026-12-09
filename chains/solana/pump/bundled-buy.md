@@ -26,7 +26,7 @@ CiaoTool Pump 多地址捆绑买入是一款面向 Pump.fun 与 PumpSwap 的多�
 
 立即在 Pump.fun 和 PumpSwap 平台上，用 CiaoTool 进行多地址捆绑买入操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/multi-address-buy" %}
 
 ***
 

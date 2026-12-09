@@ -20,7 +20,7 @@ CiaoTool Solana 靓号地址生成是一款免费的自定义钱包工具。输�
 
 立即在 Solana 网络上，用 CiaoTool​ 批靓号地址生成：
 
-{% embed url="https://ciaotool.io/zh-Hans/wallet/vanity-address" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/wallet/vanity-address" %}
 
 ***
 

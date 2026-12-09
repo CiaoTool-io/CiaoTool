@@ -5,7 +5,7 @@ description: 一键清仓工具可以帮助用户自动卖出钱包中的所有�
 # Solana 一键清仓教程
 
 {% hint style="success" %}
-**Solana 一键清仓：**[https://ciaotool.io/zh-Hans/wallet/sweeper](https://ciaotool.io/zh-Hans/wallet/sweeper)
+**Solana 一键清仓：**[https://sol.ciaotool.io/zh-Hans/wallet/sweeper](https://sol.ciaotool.io/zh-Hans/wallet/sweeper)
 {% endhint %}
 
 #### 🧩 如何使用一键清仓？

@@ -14,7 +14,7 @@ SOL 是 Solana 网络的原生资产，用于支付网络费用；WSOL 是符合
 
 立即在 Solana 上，用 CiaoTool 进行 WSOL 转换兑换操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/wallet/solana-wrapper" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/wallet/solana-wrapper" %}
 
 ***
 

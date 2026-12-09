@@ -7,7 +7,7 @@ description: >-
 # Solana - 租金回收教程
 
 {% hint style="success" %}
-Solana 租金回收：[https://ciaotool.io/zh-Hans/wallet/claim-rent](https://ciaotool.io/zh-Hans/wallet/claim-rent)
+Solana 租金回收：[https://sol.ciaotool.io/zh-Hans/wallet/claim-rent](https://sol.ciaotool.io/zh-Hans/wallet/claim-rent)
 {% endhint %}
 
 #### 📝 使用步骤

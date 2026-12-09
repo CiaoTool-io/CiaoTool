@@ -26,7 +26,7 @@ CiaoTool Bonk 多地址捆绑买入是一款面向 Bonk.fun 的多钱包交易�
 
 立即在 Bonk 上，用 CiaoTool 进行多地址捆绑买入操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/bonk/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/bonk/multi-address-buy" %}
 
 ***
 

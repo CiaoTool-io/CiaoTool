@@ -18,7 +18,7 @@ CiaoTool PumpFun 创建并买入是一款代币发行与多钱包买入工具，
 
 立即在 PumpFun 上，用 CiaoTool​ 创建并买入功能进行一键开盘操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/create-and-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/create-and-buy" %}
 
 ***
 

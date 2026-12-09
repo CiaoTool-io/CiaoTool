@@ -5,7 +5,7 @@ description: 无需代码实现账户权限管理，此功能可恢复特定账�
 # Solana - 解冻账户教程
 
 {% hint style="success" %}
-**Solana 解冻账户：**[https://ciaotool.io/zh-Hans/token/unfreeze-account](https://ciaotool.io/zh-Hans/token/unfreeze-account)
+**Solana 解冻账户：**[https://sol.ciaotool.io/zh-Hans/token/unfreeze-account](https://sol.ciaotool.io/zh-Hans/token/unfreeze-account)
 {% endhint %}
 
 #### **🎯 什么是 Solana 解冻账户？**

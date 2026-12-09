@@ -18,7 +18,7 @@ description: >-
 
 立即在 Bonk 上，用 CiaoTool 市值管理进行多地址批量兑换操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/bonk/batch-swap" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/bonk/batch-swap" %}
 
 ***
 

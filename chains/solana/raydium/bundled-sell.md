@@ -26,7 +26,7 @@ description: >-
 
 立即在 Solana 上，用 CiaoTool 进行多地址捆绑卖出操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/raydium/multi-address-sell" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/raydium/multi-address-sell" %}
 
 ***
 

@@ -25,7 +25,7 @@ CiaoTool Solana 批量创建钱包是一款免费的地址生成工具，可一�
 
 立即在 Solana 网络上，用 CiaoTool​ 批量创建钱包：
 
-{% embed url="https://ciaotool.io/zh-Hans/wallet/wallet-create" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/wallet/wallet-create" %}
 
 ***
 

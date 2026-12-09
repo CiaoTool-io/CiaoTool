@@ -16,7 +16,7 @@ description: >-
 
 立即在 Solana 上，用 CiaoTool 进提升持币人数操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/raydium/new-address-holders" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/raydium/new-address-holders" %}
 
 ***
 

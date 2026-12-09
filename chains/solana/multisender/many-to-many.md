@@ -24,7 +24,7 @@ CiaoTool Solana 多对多转账是一款免代码批量转账工具，支持从�
 
 立即在 Solana 上，用 CiaoTool​ 批量转账功能进行多对多转账操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/transfer/many-to-many" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/transfer/many-to-many" %}
 
 ***
 

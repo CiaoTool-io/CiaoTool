@@ -16,7 +16,7 @@ description: >-
 
 立即在 Pump.fun 和 PumpSwap 平台 上，用 CiaoTool 进提升持币人数操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/new-address-holders" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/new-address-holders" %}
 
 ***
 

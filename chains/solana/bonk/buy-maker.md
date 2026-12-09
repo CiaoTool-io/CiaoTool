@@ -18,7 +18,7 @@ description: >-
 
 立即在 Bonk 上，用 CiaoTool 进提升交易人数操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/bonk/newaddr-buyers-markers" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/bonk/newaddr-buyers-markers" %}
 
 ***
 

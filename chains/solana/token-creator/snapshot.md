@@ -2,10 +2,10 @@
 description: CiaoTool 代币快照工具可帮助你在短时间内完成指定代币的持有人快照统计，适用于市值监控、精细化用户分析或空投分发准备。
 ---
 
-# Solana  - 代币快照
+# Solana - 代币快照
 
 {% hint style="success" %}
-**Solana 代币快照**：[https://ciaotool.io/zh-Hans/token/holder-snapshot](https://ciaotool.io/zh-Hans/token/holder-snapshot)
+**Solana 代币快照**：[https://sol.ciaotool.io/zh-Hans/token/holder-snapshot](https://sol.ciaotool.io/zh-Hans/token/holder-snapshot)
 {% endhint %}
 
 #### **🎯 什么是 Solana 代币快照？**

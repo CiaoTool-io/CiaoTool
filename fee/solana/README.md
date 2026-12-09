@@ -10,43 +10,43 @@ description: >-
 
 ### 创建代币
 
-* [**代币创建**](https://ciaotool.io/zh-Hans/token/create-token)：0.075 SOL
-* [**税费代币创建**](https://ciaotool.io/zh-Hans/token/tax-token)：0.075 SOL
+* [**代币创建**](https://sol.ciaotool.io/zh-Hans/token/create-token)：0.075 SOL
+* [**税费代币创建**](https://sol.ciaotool.io/zh-Hans/token/tax-token)：0.075 SOL
 
 ### 代币管理
 
-* [**提取税费**](https://ciaotool.io/zh-Hans/token/tax-fee-claim)：0.075 SOL
-* [**代币增发**](https://ciaotool.io/zh-Hans/token/mint)：0.075 SOL
-* [**代币更新**](https://ciaotool.io/zh-Hans/token/update)：0.0375 SOL
-* [**燃烧代币**](https://ciaotool.io/zh-Hans/token/burn)：0.0375 SOL
-* [**冻结账户**](https://ciaotool.io/zh-Hans/token/freeze-account)：0.0225 SOL
-* [**解冻账户**](https://ciaotool.io/zh-Hans/token/unfreeze-account)：0.0375 SOL
-* [**撤销权限**](https://ciaotool.io/zh-Hans/token/token-authority)：0.075 SOL
+* [**提取税费**](https://sol.ciaotool.io/zh-Hans/token/tax-fee-claim)：0.075 SOL
+* [**代币增发**](https://sol.ciaotool.io/zh-Hans/token/mint)：0.075 SOL
+* [**代币更新**](https://sol.ciaotool.io/zh-Hans/token/update)：0.0375 SOL
+* [**燃烧代币**](https://sol.ciaotool.io/zh-Hans/token/burn)：0.0375 SOL
+* [**冻结账户**](https://sol.ciaotool.io/zh-Hans/token/freeze-account)：0.0225 SOL
+* [**解冻账户**](https://sol.ciaotool.io/zh-Hans/token/unfreeze-account)：0.0375 SOL
+* [**撤销权限**](https://sol.ciaotool.io/zh-Hans/token/token-authority)：0.075 SOL
 
 ### 代币工具
 
-* [**代币快照**](https://ciaotool.io/zh-Hans/token/holder-snapshot)**：**&#x514D;费
+* [**代币快照**](https://sol.ciaotool.io/zh-Hans/token/holder-snapshot)**：**&#x514D;费
 
 ***
 
 ## 批量转账
 
-* [**一对多转账**](https://ciaotool.io/zh-Hans/transfer/one-to-many)：0.00075 SOL / 每个地址
-* [**多转一转账**](https://ciaotool.io/zh-Hans/transfer/many-to-one)：0.00075 SOL / 每个地址
-* [**多对多转账**](https://ciaotool.io/zh-Hans/transfer/many-to-many)：0.00075 SOL / 每个地址
-* [**SOL 中转转账**](https://ciaotool.io/zh-Hans/transfer/relay-transfer)**：**&#x30;.00075 SOL / 每个地址
-* [**冷换仓**](https://ciaotool.io/zh-Hans/asset-migration/fragmentation)：0.0001875 SOL / 每个地址
+* [**一对多转账**](https://sol.ciaotool.io/zh-Hans/transfer/one-to-many)：0.00075 SOL / 每个地址
+* [**多转一转账**](https://sol.ciaotool.io/zh-Hans/transfer/many-to-one)：0.00075 SOL / 每个地址
+* [**多对多转账**](https://sol.ciaotool.io/zh-Hans/transfer/many-to-many)：0.00075 SOL / 每个地址
+* [**SOL 中转转账**](https://sol.ciaotool.io/zh-Hans/transfer/relay-transfer)**：**&#x30;.00075 SOL / 每个地址
+* [**冷换仓**](https://sol.ciaotool.io/zh-Hans/asset-migration/fragmentation)：0.0001875 SOL / 每个地址
 
 ***
 
 ## 钱包管理
 
-* [**批量创建钱包**](https://ciaotool.io/zh-Hans/wallet/wallet-create)：免费
-* [**靓号地址**](https://ciaotool.io/zh-Hans/wallet/vanity-address)：免费
-* [**租金回收**](https://ciaotool.io/zh-Hans/wallet/claim-rent)：回收金额的 2%
-* [**批量租金回收**](https://ciaotool.io/zh-Hans/wallet/claim-rent-batch)：回收金额的 2%
-* [**WSOL 转换器**](https://ciaotool.io/zh-Hans/wallet/solana-wrapper)：免费
-* [**一键清仓**](https://ciaotool.io/zh-Hans/wallet/sweeper)：卖出金额的 1%
+* [**批量创建钱包**](https://sol.ciaotool.io/zh-Hans/wallet/wallet-create)：免费
+* [**靓号地址**](https://sol.ciaotool.io/zh-Hans/wallet/vanity-address)：免费
+* [**租金回收**](https://sol.ciaotool.io/zh-Hans/wallet/claim-rent)：回收金额的 2%
+* [**批量租金回收**](https://sol.ciaotool.io/zh-Hans/wallet/claim-rent-batch)：回收金额的 2%
+* [**WSOL 转换器**](https://sol.ciaotool.io/zh-Hans/wallet/solana-wrapper)：免费
+* [**一键清仓**](https://sol.ciaotool.io/zh-Hans/wallet/sweeper)：卖出金额的 1%
 
 ***
 
@@ -56,9 +56,9 @@ description: >-
 适用于 Raydium AMM、CLPP 和 CPMM
 {% endhint %}
 
-* [**多地址捆绑买入**](https://ciaotool.io/zh-Hans/raydium/multi-address-buy)：0.0075 SOL / 每个地址
-* [**卖出并捆绑买入**](https://ciaotool.io/zh-Hans/raydium/sell-buy)：0.0075 SOL / 每个地址
-* [**多地址捆绑卖出**](https://ciaotool.io/zh-Hans/raydium/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
+* [**多地址捆绑买入**](https://sol.ciaotool.io/zh-Hans/raydium/multi-address-buy)：0.0075 SOL / 每个地址
+* [**卖出并捆绑买入**](https://sol.ciaotool.io/zh-Hans/raydium/sell-buy)：0.0075 SOL / 每个地址
+* [**多地址捆绑卖出**](https://sol.ciaotool.io/zh-Hans/raydium/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
 
 ```
  0 <地址数≤  5，每个地址 0.0075 SOL
@@ -69,11 +69,11 @@ description: >-
 地址数> 25，每个地址 0.00375 SOL
 ```
 
-* [**市值管理**](https://ciaotool.io/zh-Hans/raydium/market-making)：0.00075 SOL / 每次交易
-* [**防夹交易量提升**](https://ciaotool.io/zh-Hans/raydium/anti-mev)：0.00375 SOL / 每次交易
-* [**批量交易**](https://ciaotool.io/zh-Hans/raydium/batch-swap)：0.001875 SOL / 每次交易
-* [**提升交易人数**](https://ciaotool.io/zh-Hans/raydium/newaddr-buyers-markers)：0.00015 SOL / 每个地址
-* [**提升持币人数**](https://ciaotool.io/zh-Hans/raydium/new-address-holders)：0.00015 SOL / 每个地址
+* [**市值管理**](https://sol.ciaotool.io/zh-Hans/raydium/market-making)：0.00075 SOL / 每次交易
+* [**防夹交易量提升**](https://sol.ciaotool.io/zh-Hans/raydium/anti-mev)：0.00375 SOL / 每次交易
+* [**批量交易**](https://sol.ciaotool.io/zh-Hans/raydium/batch-swap)：0.001875 SOL / 每次交易
+* [**提升交易人数**](https://sol.ciaotool.io/zh-Hans/raydium/newaddr-buyers-markers)：0.00015 SOL / 每个地址
+* [**提升持币人数**](https://sol.ciaotool.io/zh-Hans/raydium/new-address-holders)：0.00015 SOL / 每个地址
 
 ***
 
@@ -85,15 +85,15 @@ description: >-
 
 ### 发射代币
 
-* [**创建代币并买入**](https://ciaotool.io/zh-Hans/pump/create-and-buy)：阶梯定价，低至 0.03375 SOL / 每个地址
+* [**创建代币并买入**](https://sol.ciaotool.io/zh-Hans/pump/create-and-buy)：阶梯定价，低至 0.03375 SOL / 每个地址
 
 ```
  0 <地址数≤  4，每个0.0375 SOL
  4 <地址数≤  8，每个0.03375 SOL
 ```
 
-* [**创建并迁移买入**](https://ciaotool.io/zh-Hans/pump/graduation-sniper)：0.75 SOL
-* [**捆绑并迁移买入**](https://ciaotool.io/zh-Hans/pump/bundled-graduate)**：**&#x30;.75 SOL
+* [**创建并迁移买入**](https://sol.ciaotool.io/zh-Hans/pump/graduation-sniper)：0.75 SOL
+* [**捆绑并迁移买入**](https://sol.ciaotool.io/zh-Hans/pump/bundled-graduate)**：**&#x30;.75 SOL
 
 ### 市值管理
 
@@ -101,9 +101,9 @@ description: >-
 适用于 PumpFun 和 PumpSwap
 {% endhint %}
 
-* [**多地址捆绑买入**](https://ciaotool.io/zh-Hans/pump/multi-address-buy)：0.0075 SOL / 每个地址
-* [**卖出并捆绑买入**](https://ciaotool.io/zh-Hans/pump/sell-buy)：0.0075 SOL / 每个地址
-* [**多地址捆绑卖出**](https://ciaotool.io/zh-Hans/pump/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
+* [**多地址捆绑买入**](https://sol.ciaotool.io/zh-Hans/pump/multi-address-buy)：0.0075 SOL / 每个地址
+* [**卖出并捆绑买入**](https://sol.ciaotool.io/zh-Hans/pump/sell-buy)：0.0075 SOL / 每个地址
+* [**多地址捆绑卖出**](https://sol.ciaotool.io/zh-Hans/pump/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
 
 ```
  0 <地址数≤  5，每个地址 0.0075 SOL
@@ -114,12 +114,12 @@ description: >-
 地址数> 25，每个地址 0.00375 SOL
 ```
 
-* [**市值管理**](https://ciaotool.io/zh-Hans/pump/market-making)：0.00075 SOL / 每次交易
-* [**防夹交易量机器人**](https://ciaotool.io/zh-Hans/pump/anti-mev)：0.00375 SOL / 每次交易
-* [**PumpFun 微量交易**](https://ciaotool.io/zh-Hans/pump/micro-trading)：0.00075 SOL / 每笔交易
-* [**批量交易**](https://ciaotool.io/zh-CN/pump/multi-swap)：0.001875 SOL / 每次交易
-* [**提升交易人数**](https://ciaotool.io/zh-Hans/pump/newaddr-buyers-markers)：0.00015 SOL / 每个地址
-* [**提升持币人数**](https://ciaotool.io/zh-Hans/pump/new-address-holders)：0.00015 SOL / 每个地址
+* [**市值管理**](https://sol.ciaotool.io/zh-Hans/pump/market-making)：0.00075 SOL / 每次交易
+* [**防夹交易量机器人**](https://sol.ciaotool.io/zh-Hans/pump/anti-mev)：0.00375 SOL / 每次交易
+* [**PumpFun 微量交易**](https://sol.ciaotool.io/zh-Hans/pump/micro-trading)：0.00075 SOL / 每笔交易
+* [**批量交易**](https://sol.ciaotool.io/zh-Hans/pump/batch-swap)：0.001875 SOL / 每次交易
+* [**提升交易人数**](https://sol.ciaotool.io/zh-Hans/pump/newaddr-buyers-markers)：0.00015 SOL / 每个地址
+* [**提升持币人数**](https://sol.ciaotool.io/zh-Hans/pump/new-address-holders)：0.00015 SOL / 每个地址
 
 ## Bonk 专区
 
@@ -127,10 +127,10 @@ description: >-
 适用于 SOL 和 USD1 为计价方式的 Bonk 代币
 {% endhint %}
 
-* [**创建代币并买入**](https://ciaotool.io/zh-Hans/bonk/create-and-buy)：0.0225 SOL / 每个地址
-* [**多地址捆绑买入**](https://ciaotool.io/zh-Hans/bonk/multi-address-buy)：0.0075 SOL / 每个地址
-* [**卖出并捆绑买入**](https://ciaotool.io/zh-Hans/bonk/sell-buy)：0.0075 SOL / 每个地址
-* [**多地址捆绑卖出**](https://ciaotool.io/zh-Hans/bonk/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
+* [**创建代币并买入**](https://sol.ciaotool.io/zh-Hans/bonk/create-and-buy)：0.0225 SOL / 每个地址
+* [**多地址捆绑买入**](https://sol.ciaotool.io/zh-Hans/bonk/multi-address-buy)：0.0075 SOL / 每个地址
+* [**卖出并捆绑买入**](https://sol.ciaotool.io/zh-Hans/bonk/sell-buy)：0.0075 SOL / 每个地址
+* [**多地址捆绑卖出**](https://sol.ciaotool.io/zh-Hans/bonk/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
 
 ```
  0 <地址数≤  5，每个地址 0.0075 SOL
@@ -141,11 +141,11 @@ description: >-
 地址数> 25，每个地址 0.00375 SOL
 ```
 
-* [**市值管理**](https://ciaotool.io/zh-Hans/bonk/market-making)：0.00075 SOL / 每次交易
-* [**防夹交易量机器人**](https://ciaotool.io/zh-Hans/bonk/anti-mev)：0.00375 SOL / 每次交易
-* [**批量交易**](https://ciaotool.io/zh-Hans/bonk/batch-swap)：0.001875 SOL / 每次交易
-* [**提升交易人数**](https://ciaotool.io/zh-Hans/bonk/newaddr-buyers-markers)：0.00015 SOL / 每个地址
-* [**提升持币人数**](https://ciaotool.io/zh-Hans/bonk/new-address-holders)：0.00015 SOL / 每个地址
+* [**市值管理**](https://sol.ciaotool.io/zh-Hans/bonk/market-making)：0.00075 SOL / 每次交易
+* [**防夹交易量机器人**](https://sol.ciaotool.io/zh-Hans/bonk/anti-mev)：0.00375 SOL / 每次交易
+* [**批量交易**](https://sol.ciaotool.io/zh-Hans/bonk/batch-swap)：0.001875 SOL / 每次交易
+* [**提升交易人数**](https://sol.ciaotool.io/zh-Hans/bonk/newaddr-buyers-markers)：0.00015 SOL / 每个地址
+* [**提升持币人数**](https://sol.ciaotool.io/zh-Hans/bonk/new-address-holders)：0.00015 SOL / 每个地址
 
 ***
 
@@ -155,9 +155,9 @@ description: >-
 适用于 Meteora DBC、DLMM 和 DAMM V2 池子
 {% endhint %}
 
-* [**多地址捆绑买入**](https://ciaotool.io/zh-Hans/meteora/multi-address-buy)：0.0075 SOL / 每个地址
-* [**卖出并捆绑买入**](https://ciaotool.io/zh-Hans/meteora/sell-buy)：0.0075 SOL / 每个地址
-* [**多地址捆绑卖出**](https://ciaotool.io/zh-Hans/meteora/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
+* [**多地址捆绑买入**](https://sol.ciaotool.io/zh-Hans/meteora/multi-address-buy)：0.0075 SOL / 每个地址
+* [**卖出并捆绑买入**](https://sol.ciaotool.io/zh-Hans/meteora/sell-buy)：0.0075 SOL / 每个地址
+* [**多地址捆绑卖出**](https://sol.ciaotool.io/zh-Hans/meteora/multi-address-sell)：阶梯定价，低至 0.00375 SOL / 每个地址
 
 ```
  0 <地址数≤  5，每个地址 0.0075 SOL
@@ -168,11 +168,11 @@ description: >-
 地址数> 25，每个地址 0.00375 SOL
 ```
 
-* [**市值管理**](https://ciaotool.io/zh-Hans/meteora/market-making)：0.00075 SOL / 每次交易
-* [**防夹交易量机器人**](https://ciaotool.io/zh-Hans/meteora/anti-mev)：0.00375 SOL / 每次交易
-* [**批量交易**](https://ciaotool.io/zh-Hans/meteora/batch-swap)：0.001875 SOL / 每次交易
-* [**提升交易人数**](https://ciaotool.io/zh-Hans/meteora/newaddr-buyers-markers)：0.00015 SOL / 每个地址
-* [**提升持币人数**](https://ciaotool.io/zh-Hans/meteora/new-address-holders)：0.00015 SOL / 每个地址
+* [**市值管理**](https://sol.ciaotool.io/zh-Hans/meteora/market-making)：0.00075 SOL / 每次交易
+* [**防夹交易量机器人**](https://sol.ciaotool.io/zh-Hans/meteora/anti-mev)：0.00375 SOL / 每次交易
+* [**批量交易**](https://sol.ciaotool.io/zh-Hans/meteora/batch-swap)：0.001875 SOL / 每次交易
+* [**提升交易人数**](https://sol.ciaotool.io/zh-Hans/meteora/newaddr-buyers-markers)：0.00015 SOL / 每个地址
+* [**提升持币人数**](https://sol.ciaotool.io/zh-Hans/meteora/new-address-holders)：0.00015 SOL / 每个地址
 
 ***
 

@@ -25,7 +25,7 @@ CiaoTool Solana 冷换仓是一款批量代币分仓工具，可将集中在一�
 
 立即在 Solana 网络上，用 CiaoTool​ 冷换仓功能进行持仓打散与碎片化资产迁移操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/asset-migration/fragmentation" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/asset-migration/fragmentation" %}
 
 ***
 

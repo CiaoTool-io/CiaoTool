@@ -21,7 +21,7 @@ description: 专为 Raydium 平台提供的自动化做市与交易执行工具�
 
 立即在 Solana 上，用 CiaoTool 进行市值管理操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/raydium/market-making" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/raydium/market-making" %}
 
 ***
 

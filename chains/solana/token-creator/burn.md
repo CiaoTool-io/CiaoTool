@@ -5,7 +5,7 @@ description: 便捷的永久移除流通中的代币，以提升代币的稀缺�
 # Solana - 燃烧代币教程
 
 {% hint style="success" %}
-**Solana 燃烧代币:** [https://ciaotool.io/zh-Hans/token/burn](https://ciaotool.io/zh-Hans/token/burn)
+**Solana 燃烧代币:** [https://sol.ciaotool.io/zh-Hans/token/burn](https://sol.ciaotool.io/zh-Hans/token/burn)
 {% endhint %}
 
 #### **🎯 什么是 Solana 燃烧代币？**

@@ -24,7 +24,7 @@ CiaoTool Meteora 多地址捆绑买入是一款面向 Meteora 的多钱包交易
 
 立即在 Meteora 上，用 CiaoTool 进行多地址捆绑买入操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/meteora/multi-address-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/meteora/multi-address-buy" %}
 
 ***
 

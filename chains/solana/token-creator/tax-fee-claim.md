@@ -14,7 +14,7 @@ Token-2022 产生的税费不会实时进入项目方钱包，而是暂存在收
 
 立即在 Solana 上，用 CiaoTool 进行代币税费提取操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/token/tax-fee-claim" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/token/tax-fee-claim" %}
 
 ***
 

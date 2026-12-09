@@ -25,7 +25,7 @@ CiaoTool Solana 中转转账是一款自动化资金调度工具。系统在转�
 
 立即在 Solana 上，用 CiaoTool​ 批量转账功能进行中转转账操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/transfer/relay-transfer" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/transfer/relay-transfer" %}
 
 ***
 

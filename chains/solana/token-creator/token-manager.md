@@ -5,7 +5,7 @@ description: 对钱包内代币分类整理，便于统一进行权限管理、�
 # Solana - 代币管理教程
 
 {% hint style="success" %}
-**Solana 代币管理**：[https://ciaotool.io/zh-Hans/token/management](https://ciaotool.io/zh-Hans/token/management)
+**Solana 代币管理**：[https://sol.ciaotool.io/zh-Hans/token/management](https://sol.ciaotool.io/zh-Hans/token/management)
 {% endhint %}
 
 #### **🎯 什么是 Solana 代币管理？**

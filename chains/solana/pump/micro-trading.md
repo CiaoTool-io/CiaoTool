@@ -18,7 +18,7 @@ description: >-
 
 立即在 Pump.fun 上，用 CiaoTool 微单交易机器人进行多地址自动买卖操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/micro-trading" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/micro-trading" %}
 
 ***
 

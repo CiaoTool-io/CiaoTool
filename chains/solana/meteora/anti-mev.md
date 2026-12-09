@@ -18,7 +18,7 @@ description: >-
 
 立即在 Meteora 上，用 CiaoTool 进行防夹交易量机器人操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/meteora/anti-mev" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/meteora/anti-mev" %}
 
 ***
 

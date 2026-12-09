@@ -26,7 +26,7 @@ CiaoTool 提供零代码的 Solana 代币创建工具。通过可视化界面设
 
 立即在 Solana 网络上，用 CiaoTool​ 创建标准代币：
 
-{% embed url="https://ciaotool.io/zh-Hans/token/create-token" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/token/create-token" %}
 
 ***
 

@@ -25,7 +25,7 @@ CiaoTool 提供基于 Solana Token-2022 协议的零代码税费代币创建工�
 
 立即在 Solana 网络上，用 CiaoTool​ 创建税费代币：
 
-{% embed url="https://ciaotool.io/zh-Hans/token/tax-token" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/token/tax-token" %}
 
 ***
 

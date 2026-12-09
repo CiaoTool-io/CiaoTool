@@ -16,7 +16,7 @@ description: >-
 
 系统将配置转换为独立的交易任务，并通过多地址并发提交，减少逐个切换钱包、填写参数和重复签名的操作，提升大规模资产兑换与资金调度效率。
 
-{% embed url="https://ciaotool.io/zh-Hans/raydium/batch-swap" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/raydium/batch-swap" %}
 
 ***
 

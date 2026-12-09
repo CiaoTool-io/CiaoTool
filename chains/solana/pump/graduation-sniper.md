@@ -21,7 +21,7 @@ description: >-
 
 立即在 PumpFun 上，用 CiaoTool​ 创建并迁移买入功能进行一键开盘操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/graduation-sniper" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/graduation-sniper" %}
 
 ***
 

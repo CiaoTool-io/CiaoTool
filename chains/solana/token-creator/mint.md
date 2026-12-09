@@ -5,7 +5,7 @@ description: Solana 一键增发代币，CiaoTool 代币增发工具让您根据
 # Solana - 代币增发教程
 
 {% hint style="success" %}
-**Solana 代币增发：**[https://ciaotool.io/zh-CN/token/mint](https://ciaotool.io/zh-CN/token/mint)
+**Solana 代币增发：**[https://sol.ciaotool.io/zh-Hans/token/mint](https://sol.ciaotool.io/zh-Hans/token/mint)
 {% endhint %}
 
 #### 🎯 什么是代币增发？
@@ -33,7 +33,10 @@ description: Solana 一键增发代币，CiaoTool 代币增发工具让您根据
 
 *
 
-    <figure><img src="../../../.gitbook/assets/image (824).png" alt=""><figcaption></figcaption></figure>
+```
+<figure><img src="../../../.gitbook/assets/image (824).png" alt=""><figcaption></figcaption></figure>
+```
+
 * 粘贴代币地址或下拉选择钱包内的代币。
 * 若有增发权限且未放弃，将显示增发按钮，否则会显示已放弃。
 * 必须绑定拥有代币所有权的钱包，否则会显示未拥有。

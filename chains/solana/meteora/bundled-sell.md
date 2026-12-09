@@ -26,7 +26,7 @@ description: >-
 
 立即在 Meteora 上，用 CiaoTool 进行多地址捆绑卖出操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/meteora/multi-address-sell" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/meteora/multi-address-sell" %}
 
 ***
 

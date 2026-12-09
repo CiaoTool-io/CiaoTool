@@ -23,7 +23,7 @@ CiaoTool PumpFun 捆绑并迁移买入是一款面向**已在 Pump.fun 上线、
 
 立即在 PumpFun 上，用 CiaoTool​ 捆绑并迁移买入功能进行一键开盘操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/bundled-graduate" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/bundled-graduate" %}
 
 ***
 

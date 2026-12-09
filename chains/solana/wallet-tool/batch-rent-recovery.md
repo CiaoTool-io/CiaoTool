@@ -7,7 +7,7 @@ description: >-
 # Solana 批量租金回收教程
 
 {% hint style="success" %}
-**Solana 批量租金回收：**[https://ciaotool.io/zh-Hans/wallet/claim-rent-batch](https://ciaotool.io/zh-Hans/wallet/claim-rent-batch)
+**Solana 批量租金回收：**[https://sol.ciaotool.io/zh-Hans/wallet/claim-rent-batch](https://sol.ciaotool.io/zh-Hans/wallet/claim-rent-batch)
 {% endhint %}
 
 #### 🔗 操作步骤

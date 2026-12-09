@@ -26,7 +26,7 @@ description: >-
 
 立即在 Pump.fun 和 PumpSwap 平台上，用 CiaoTool 进行多地址捆绑卖出操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/multi-address-sell" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/multi-address-sell" %}
 
 ***
 

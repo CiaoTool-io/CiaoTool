@@ -26,7 +26,7 @@ description: >-
 
 立即在 Pump.fun 和 PumpSwap 平台上，用 CiaoTool 通过卖出并多地址捆绑买入进行交易换仓操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/sell-buy" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/sell-buy" %}
 
 ***
 

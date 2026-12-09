@@ -18,7 +18,7 @@ description: >-
 
 立即在 **Pump.fun** 和 **PumpSwap** 上，用 CiaoTool 进行防夹交易量机器人操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/anti-mev" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/anti-mev" %}
 
 ***
 

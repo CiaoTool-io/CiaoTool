@@ -21,7 +21,7 @@ description: 专为 PumpFun 和 PumpSwap 平台提供的自动化做市与交易
 
 立即在 PumpFun 或 PumpSwap上，用 CiaoTool 进行市值管理操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/pump/market-making" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/pump/market-making" %}
 
 ***
 

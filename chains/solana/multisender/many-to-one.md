@@ -23,7 +23,7 @@ CiaoTool Solana 多对一转账是一款批量资产归集工具，可将多个�
 
 立即在 Solana 上，用 CiaoTool​ 批量转账功能进行多对一转账操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/transfer/many-to-one" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/transfer/many-to-one" %}
 
 ***
 

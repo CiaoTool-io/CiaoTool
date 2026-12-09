@@ -21,7 +21,7 @@ description: 专为 Meteora 平台提供的自动化做市与交易执行工具�
 
 立即在 Meteora 上，用 CiaoTool 进行市值管理操作：
 
-{% embed url="https://ciaotool.io/zh-Hans/meteora/market-making" %}
+{% embed url="https://sol.ciaotool.io/zh-Hans/meteora/market-making" %}
 
 ***
 
